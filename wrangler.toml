@@ -1,7 +1,7 @@
 # Konfigurasi Cloudflare Pages + Cloudflare D1 (100% Cloudflare, tanpa Firebase & tanpa Apps Script)
-name = "cbt-enterprise-cloudflare"
+name = "cbt-db"
 compatibility_date = "2026-01-01"
-pages_build_output_dir = "."
+pages_build_output_dir = "cbt-db"
 
 # Catatan:
 # Anda dapat menghubungkan D1 Database langsung lewat Dashboard Cloudflare Pages:
